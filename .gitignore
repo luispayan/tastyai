@@ -1,0 +1,10 @@
+.chroma
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.venv/
+.vscode/
+data/recipes.csv
+*.db
+chroma.log

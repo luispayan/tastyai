@@ -1,0 +1,21 @@
+# Core utilities
+python-dotenv
+
+# Web framework
+fastapi
+uvicorn[standard]
+
+# AI and ML
+openai
+torch
+sentence-transformers
+
+# Vector database
+chromadb==0.4.24
+
+# Optional: LangChain community integrations (for Chroma embedding interface)
+langchain-community
+
+# HTTP and async support
+httpx
+aiofiles
